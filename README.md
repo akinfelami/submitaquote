@@ -4,6 +4,7 @@ Submitaquote lets users submit a quote for approval. They quotes can then be app
 
 ## How to run locally
 
+-   Requirements: Python 3.10+ and Node.js 20.19+ (or 22.12+)
 -   Clone the repo
 -   `pip install -r requirements.txt`
 -   Start server `python server.py`
@@ -17,6 +18,8 @@ Submitaquote lets users submit a quote for approval. They quotes can then be app
      npm install
      npm start
     ```
+
+The frontends are built with [Vite](https://vite.dev). `npm start` runs the dev server (port 3000, or the next free port) and `npm run build` outputs to `build/`.
 
 ## Screenshots
 ![Screenshot 2022-06-27 at 21 23 10](https://user-images.githubusercontent.com/59776300/176078055-0a449897-689e-4450-a6d6-ac6c578bfa85.png)
